@@ -1,0 +1,10 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "sessions":       { ".indexOn": ["open", "k_link", "k_status", "k_fp"] },
+    "events":         { ".indexOn": ["sid", "k_ty", "k_link"] },
+    "login_attempts": { ".indexOn": ["t"] },
+    "links":          { ".indexOn": ["code"] }
+  }
+}

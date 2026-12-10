@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: dekhohatke-shortener
+    runtime: go
+    plan: free
+    buildCommand: go build -ldflags "-s -w" -o app .
+    startCommand: ./app
+    healthCheckPath: /health
+    envVars:
+      - key: GO_VERSION
+        value: 1.23.4
+      - key: FIREBASE_DB_URL
+        sync: false
+      - key: FIREBASE_SERVICE_ACCOUNT_JSON
+        sync: false
+      - key: ORIGIN_SECRET
+        sync: false
+      - key: ADMIN_USERNAME
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: SITE_URL
+        value: https://dekhohatke.com
+      - key: TZ
+        value: Asia/Kolkata
+      - key: TURNSTILE_SITE_KEY
+        sync: false
+      - key: TURNSTILE_SECRET_KEY
+        sync: false

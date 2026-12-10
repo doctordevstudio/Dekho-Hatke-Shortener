@@ -1,0 +1,28 @@
+:root{--bg:#0b1020;--p:#131a30;--p2:#1a2340;--b:#27325a;--t:#e8ecff;--m:#93a0cf;--ok:#22c55e;--wa:#f59e0b;--er:#ef4444;--ac:linear-gradient(135deg,#10b981,#0ea5e9);--ac2:linear-gradient(135deg,#6366f1,#8b5cf6)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:#7dd3fc;text-decoration:none}button,input,select,textarea{font:inherit}
+.login{max-width:360px;margin:12vh auto;padding:28px;background:var(--p);border:1px solid var(--b);border-radius:16px}
+.shell{display:grid;grid-template-columns:210px 1fr;min-height:100vh}
+.side{background:var(--p);border-right:1px solid var(--b);padding:16px 10px;position:sticky;top:0;height:100vh;overflow:auto}
+.side h1{font-size:16px;margin:0 8px 14px;background:var(--ac);-webkit-background-clip:text;background-clip:text;color:transparent}
+.side a{display:block;padding:9px 12px;border-radius:10px;color:var(--m);margin-bottom:2px}.side a.on,.side a:hover{background:var(--p2);color:var(--t)}
+.main{padding:18px 22px;min-width:0}.top{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}.top h2{margin:0;font-size:20px;margin-right:auto}
+.card{background:var(--p);border:1px solid var(--b);border-radius:14px;padding:14px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.kpi{background:var(--p);border:1px solid var(--b);border-radius:14px;padding:12px}.kpi b{display:block;font-size:24px}.kpi span{color:var(--m);font-size:12px}
+.btn{border:0;border-radius:10px;padding:8px 14px;color:#fff;background:var(--ac);cursor:pointer;font-weight:600}.btn.s{padding:5px 10px;font-size:12px}
+.btn.g{background:var(--p2);border:1px solid var(--b);color:var(--t)}.btn.r{background:linear-gradient(135deg,#f43f5e,#ef4444)}.btn.v{background:var(--ac2)}.btn:disabled{opacity:.5}
+input,select,textarea{background:var(--bg);border:1px solid var(--b);color:var(--t);border-radius:9px;padding:8px 10px;width:100%}
+label{display:block;color:var(--m);font-size:12px;margin:10px 0 4px}.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1;min-width:140px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{padding:6px 12px;border-radius:99px;background:var(--p2);border:1px solid var(--b);color:var(--m);cursor:pointer}.chip.on{background:var(--ac);color:#fff;border-color:transparent}
+table{width:100%;border-collapse:collapse}th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--b);white-space:nowrap}th{color:var(--m);font-size:12px}
+.tw{overflow:auto}.tag{padding:2px 8px;border-radius:99px;font-size:11px;font-weight:700}.completed{background:#14532d;color:#86efac}.failed{background:#7f1d1d;color:#fca5a5}.pending{background:#78350f;color:#fcd34d}.active{background:#1e3a8a;color:#93c5fd}
+.muted{color:var(--m)}.mono{font-family:ui-monospace,Consolas,monospace;font-size:12px}
+.modal{position:fixed;inset:0;background:#000a;display:flex;align-items:center;justify-content:center;padding:14px;z-index:20}.modal>div{background:var(--p);border:1px solid var(--b);border-radius:16px;padding:18px;width:min(640px,100%);max-height:92vh;overflow:auto}
+#toast{position:fixed;bottom:16px;right:16px;z-index:30}#toast div{background:var(--p2);border:1px solid var(--b);padding:10px 14px;border-radius:10px;margin-top:8px}
+.bars{display:flex;align-items:flex-end;gap:3px;height:150px}.bars>div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:1px;min-width:3px}.bars i{display:block;border-radius:2px 2px 0 0}
+.leg{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px;font-size:12px;color:var(--m)}.leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
+.hb{display:flex;align-items:center;gap:8px;margin:4px 0}.hb div{height:8px;border-radius:5px;background:var(--ac)}
+.pager{display:flex;gap:8px;justify-content:flex-end;margin-top:10px;align-items:center}
+.tl{border-left:2px solid var(--b);margin-left:6px;padding-left:12px}.tl div{margin-bottom:8px}
+@media(max-width:760px){.shell{grid-template-columns:1fr}.side{position:static;height:auto;display:flex;flex-wrap:wrap;gap:4px}.side h1{width:100%}.main{padding:12px}}
